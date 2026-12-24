@@ -228,23 +228,23 @@ details.more summary:hover { text-decoration-thickness: 3px; }
 .h1-zh, .h2-zh { display: block; font-size: .6em; line-height: 1.3; margin-top: .25em; }
 .feat-group { padding-bottom: var(--s5); }
 .feat-group:last-child { padding-bottom: 0; }
-.feat { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px var(--s3); padding-block: var(--s3); border-bottom: 1px solid var(--line); }
-.feat:first-child { padding-top: 4px; }
-.feat:last-child { border-bottom: 0; }
-.feat .kind { grid-column: 1 / -1; font-weight: 600; }
-.feat time { margin-left: var(--s2); font-weight: 400; color: var(--grey); font-variant-numeric: tabular-nums; }
-.feat h3 { font-size: 1.25rem; line-height: 1.35; margin-bottom: var(--s1); }
-.feat p + p { margin-top: 6px; }
-.feat .by { color: var(--grey); font-size: 1rem; }
-.feat .zh-text { line-height: 1.75; }
-.feat .zh-text h3 { line-height: 1.45; text-wrap: wrap; }
-.feat figure { grid-column: 1 / -1; }
+.feat { margin-bottom: var(--s4); }
+.feat:last-child { margin-bottom: 0; }
+.feat h3 { padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
+.feat h3 span { margin-left: .35em; font-weight: 400; }
+.feat li { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 4px var(--s3); padding-block: 14px; border-bottom: 1px solid var(--line); line-height: 1.5; }
+.feat li:last-child { border-bottom: 0; padding-bottom: 0; }
+.feat li p { grid-column: span 3; margin: 0; }
+.feat li .who { grid-column: span 2; font-weight: 600; }
+.feat .who span { display: inline-block; }
+.feat .context, .feat .context .who { color: var(--grey); font-weight: 400; font-variant-numeric: tabular-nums; }
+.feat figure { grid-column: 3 / -1; margin-top: var(--s1); }
 .feat figure img { width: 100%; max-height: 420px; object-fit: cover; }
 .feat figcaption { padding-top: var(--s1); font-size: var(--t-small); color: var(--grey); }
 .callout-text { grid-column: span 5; }
 .callout .callout-text p + p { margin-top: var(--s1); }
 @media (max-width: 860px) { .callout-text { grid-column: 1 / -1; } }
-@media (max-width: 600px) { .feat { grid-template-columns: minmax(0, 1fr); gap: var(--s2); } }
+@media (max-width: 720px) { .feat li p, .feat li .who, .feat figure { grid-column: 1 / -1; } }
 
 /* ---------- PI profile ---------- */
 .contact { margin-top: var(--s2); font-size: 1rem; }
