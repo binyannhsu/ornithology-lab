@@ -68,7 +68,7 @@ a:hover { text-decoration-thickness: 3px; }
 .nav a[aria-current="page"] { border-bottom-color: var(--yellow); }
 .nav-toggle { display: none; width: 48px; height: 48px; place-items: center; background: none; border: 2px solid var(--ink); color: var(--ink); cursor: pointer; }
 .nav-toggle svg { width: 24px; height: 24px; display: block; }
-@media (max-width: 860px) {
+@media (max-width: 1039px) {
   .nav-toggle { display: grid; }
   .nav { position: absolute; top: 100%; left: 0; right: 0; background: var(--paper); border-bottom: var(--rule); display: none; }
   .nav.open { display: block; }
@@ -222,6 +222,29 @@ details.more summary:hover { text-decoration-thickness: 3px; }
 .person h3 + p, .person .years + p { grid-row: 1 / span 2; }
 .person p.award { grid-row: 3; font-size: 1rem; font-weight: 600; justify-self: start; }
 @media (max-width: 720px) { .person > div { display: block; } .person p { margin-top: 6px; } }
+
+/* ---------- Student achievements (English and Chinese side by side) ---------- */
+:lang(zh-Hant-TW) { letter-spacing: 0; }
+.h1-zh, .h2-zh { display: block; font-size: .6em; line-height: 1.3; margin-top: .25em; }
+.feat-group { padding-bottom: var(--s5); }
+.feat-group:last-child { padding-bottom: 0; }
+.feat { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px var(--s3); padding-block: var(--s3); border-bottom: 1px solid var(--line); }
+.feat:first-child { padding-top: 4px; }
+.feat:last-child { border-bottom: 0; }
+.feat .kind { grid-column: 1 / -1; font-weight: 600; }
+.feat time { margin-left: var(--s2); font-weight: 400; color: var(--grey); font-variant-numeric: tabular-nums; }
+.feat h3 { font-size: 1.25rem; line-height: 1.35; margin-bottom: var(--s1); }
+.feat p + p { margin-top: 6px; }
+.feat .by { color: var(--grey); font-size: 1rem; }
+.feat .zh-text { line-height: 1.75; }
+.feat .zh-text h3 { line-height: 1.45; text-wrap: wrap; }
+.feat figure { grid-column: 1 / -1; }
+.feat figure img { width: 100%; max-height: 420px; object-fit: cover; }
+.feat figcaption { padding-top: var(--s1); font-size: var(--t-small); color: var(--grey); }
+.callout-text { grid-column: span 5; }
+.callout .callout-text p + p { margin-top: var(--s1); }
+@media (max-width: 860px) { .callout-text { grid-column: 1 / -1; } }
+@media (max-width: 600px) { .feat { grid-template-columns: minmax(0, 1fr); gap: var(--s2); } }
 
 /* ---------- PI profile ---------- */
 .contact { margin-top: var(--s2); font-size: 1rem; }
