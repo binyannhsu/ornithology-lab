@@ -34,10 +34,12 @@ The two colours come from the great tit in the lab logo. All colours, type sizes
 
 ## Publishing with GitHub Pages
 
+The site is at <https://binyannhsu.github.io/ornithology-lab/>.
 Settings → Pages → Build and deployment → Source: *Deploy from a branch*, Branch: `main`, folder `/ (root)`.
+Every change to `main` goes live within a few minutes.
 
-Because this repository is named `binyannhsu`, the site will be at `https://binyannhsu.github.io/binyannhsu/`.
-To get the shorter `https://binyannhsu.github.io/`, rename the repository to `binyannhsu.github.io`.
-(Note: a repository named exactly like your username is also shown as the README on your GitHub profile.)
+- The address comes from the repository name. If you rename the repository, update the full addresses in the head of each page and in `sitemap.xml`.
+- Search engines only read `robots.txt` at the main address, so it lives in the `binyannhsu.github.io` repository, together with a `sitemap.xml` that points to the one here.
+- That repository also forwards the lab's old page addresses to this site.
 
 To preview locally: `python3 -m http.server` in this folder, then open http://localhost:8000.
