@@ -13,6 +13,7 @@ The site is plain HTML and CSS with no build step, so it can be hosted on GitHub
 | `research.html` | Six research themes |
 | `publications.html` | Journal papers (with search box) and conference presentations |
 | `people.html` | PI, current members, alumni |
+| `achievements.html` | Student achievements, in English and Traditional Chinese |
 | `profile.html` | PI CV: positions, education, grants, peer review |
 
 Shared styles are in `assets/css/style.css`, the menu and publication search in `assets/js/main.js`.
@@ -28,9 +29,10 @@ The two colours come from the great tit in the lab logo. All colours, type sizes
 - **Add a news item:** in `index.html`, copy a `<li>` inside `<ul class="timeline">` and put it at the top. Add `class="highlight"` to show it in bold.
 - **Add a paper:** in `publications.html`, copy a `<li class="pub">` block into the right year (for a new year, copy a whole `<section class="pub-group ruled split">` block). Wrap your own name in `<b>…</b>`.
 - **Add a person:** in `people.html`, copy a `<div class="person">` block. To add a photo, put it in `assets/img/people/` and write `<span class="avatar" style="background-image:url('assets/img/people/name.jpg')"></span>`.
+- **Add a student achievement:** in `achievements.html`, copy a `<li class="feat">` block to the top of the right year (for a new year, copy a whole `<section class="feat-group ruled split">` block). Fill in both the `en` and the `zh-text` part. For a photo, add `<figure><img src="assets/img/people/name.jpg" alt="..."><figcaption>...</figcaption></figure>` as the last thing in the block. Ask the student before adding a name or photo.
 - **Photos:** all images from the old Weebly site are in `assets/img/photos/` (page banners and captioned photos) and `assets/img/logos/` (institution, funder and conference logos). The lab logo is `assets/img/logo.png`. Files such as PDFs live in `assets/files/`.
 - **Swap a banner:** replace the file in `assets/img/photos/` with one of the same name, or change the `<img src=...>` inside `<figure class="photo">`. `--focus` sets which part of the photo stays visible when it is cropped (left-right, then top-bottom).
-- **Header and footer** are repeated in each page; change all five files when you edit them.
+- **Header and footer** are repeated in each page; change all six files when you edit them.
 
 ## Publishing with GitHub Pages
 
