@@ -175,6 +175,10 @@ details.more summary:hover { text-decoration-thickness: 3px; }
 .pills li { line-height: 1.5; }
 .research-item .meta { margin-top: var(--s3); padding-top: var(--s2); border-top: 1px solid var(--line); font-size: 1rem; }
 
+/* ---------- Join us: links to the parts of the page ---------- */
+.jump { display: flex; flex-wrap: wrap; gap: 0 var(--s3); margin-top: var(--s3); padding-top: var(--s1); border-top: 1px solid var(--line); font-size: 1.0625rem; }
+.jump a { display: block; padding-block: 8px; font-weight: 600; }
+
 /* ---------- Publications ---------- */
 .pub-toolbar { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s3); align-items: center; margin-bottom: var(--s5); }
 .pub-toolbar input { flex: 1 1 260px; min-width: 0; min-height: 60px; padding: 0 var(--s2); font: 500 1.125rem var(--sans); color: var(--ink); background: var(--paper); border: 3px solid var(--ink); border-radius: 0; appearance: none; }
