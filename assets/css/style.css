@@ -164,6 +164,9 @@ details.more summary:hover { text-decoration-thickness: 3px; }
 .research-item h2 { font-size: clamp(1.6rem, 2.3vw, 2.1rem); line-height: 1.12; hyphens: manual; }
 .research-item .portrait { margin-top: var(--s3); }
 .research-item .portrait img { width: 200px; }
+.research-item .wide { margin-top: var(--s3); }
+.research-item .wide img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.research-item .wide figcaption { padding-top: var(--s1); font-size: var(--t-small); line-height: 1.5; color: var(--grey); }
 .research-item .text { max-width: 44rem; font-size: var(--t-lead); line-height: 1.55; }
 .pills { margin-top: var(--s2); color: var(--grey); }
 .pills li { line-height: 1.5; }
