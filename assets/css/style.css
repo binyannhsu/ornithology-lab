@@ -175,9 +175,12 @@ details.more summary:hover { text-decoration-thickness: 3px; }
 .pills li { line-height: 1.5; }
 .research-item .meta { margin-top: var(--s3); padding-top: var(--s2); border-top: 1px solid var(--line); font-size: 1rem; }
 
-/* ---------- Join us: links to the parts of the page ---------- */
+/* ---------- Join us: links to the parts of the page, and the Chinese under the English ---------- */
 .jump { display: flex; flex-wrap: wrap; gap: 0 var(--s3); margin-top: var(--s3); padding-top: var(--s1); border-top: 1px solid var(--line); font-size: 1.0625rem; }
 .jump a { display: block; padding-block: 8px; font-weight: 600; }
+
+.zh-text { margin-top: var(--s3); padding-top: var(--s3); border-top: 1px solid var(--line); line-height: 1.8; }
+.zh-text:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
 
 /* ---------- Publications ---------- */
 .pub-toolbar { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s3); align-items: center; margin-bottom: var(--s5); }
