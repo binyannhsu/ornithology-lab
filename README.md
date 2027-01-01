@@ -24,6 +24,9 @@ The typeface is Archivo (SIL Open Font License), served from `assets/fonts/` so 
 Swiss / national-park-brochure style: a dark title band, one full-width photo, thick black rules, one typeface, square corners and no shadows.
 The two colours come from the great tit in the lab logo. All colours, type sizes and spacing are variables at the top of `style.css`; change them there.
 
+The design skill used for this style is saved in `.claude/skills/web-design-engineer/`, so Claude can follow the same rules in later design work. It does not change the website itself.
+It is an unmodified copy of `skills/web-design-engineer` (version 1.3.1, commit `bd5d426`) from <https://github.com/ConardLi/web-design-skill>, used under the MIT License; keep the `LICENSE` file with it.
+
 ## Common edits
 
 - **Add a news item:** in `index.html`, copy a `<li>` inside `<ul class="timeline">` and put it at the top. Add `class="highlight"` to show it in bold.
