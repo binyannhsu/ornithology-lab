@@ -21,8 +21,8 @@ The typeface is Archivo (SIL Open Font License), served from `assets/fonts/` so 
 
 ## Design
 
-Swiss / national-park-brochure style: a dark title band, one full-width photo, thick black rules, one typeface, square corners and no shadows.
-The two colours come from the great tit in the lab logo. All colours, type sizes and spacing are variables at the top of `style.css`; change them there.
+Swiss / national-park-brochure style: an eggshell title band, one full-width photo, thick black rules, one typeface, square corners and no shadows.
+The colours come from the lab logo: the eggshell, and the great tit's dark blue cap and yellow belly. All colours, type sizes and spacing are variables at the top of `style.css`; change them there.
 
 The design skill used for this style is saved in `.claude/skills/web-design-engineer/`, so Claude can follow the same rules in later design work. It does not change the website itself.
 It is an unmodified copy of `skills/web-design-engineer` (version 1.3.1, commit `bd5d426`) from <https://github.com/ConardLi/web-design-skill>, used under the MIT License; keep the `LICENSE` file with it.

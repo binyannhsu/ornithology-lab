@@ -3,8 +3,8 @@
 
    Design system: Swiss / park-brochure ("Unigrid"), from the web-design-engineer
    skill's Vignelli recipe. One typeface, a visible 12-column order, thick black
-   rules, square corners, no shadows. The two colours come from the great tit in
-   the lab logo: its blue-black cap and its yellow belly. */
+   rules, square corners, no shadows. The colours come from the lab logo: the
+   eggshell, and the great tit's blue-black cap and yellow belly. */
 
 @font-face { font-family: "Archivo"; src: url("../fonts/archivo-latin-ext-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 @font-face { font-family: "Archivo"; src: url("../fonts/archivo-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
@@ -13,11 +13,14 @@
 
 :root {
   --paper: oklch(1 0 0);
-  --ink: oklch(0.2 0.045 275);        /* blue-black cap */
+  --ink: #1b1e3a;                     /* blue-black cap: text, rules, footer */
+  --blue: #2a2f55;                    /* lighter cap blue: "Join us" area */
+  --egg: #f5efdf;                     /* eggshell: title area */
+  --bark: #57503f;                    /* branch: secondary text on eggshell */
   --grey: oklch(0.48 0.02 275);       /* secondary text */
   --line: oklch(0.87 0.01 275);       /* hairlines */
-  --yellow: oklch(0.87 0.175 95);     /* belly */
-  --on-ink: oklch(0.84 0.015 275);    /* secondary text on the dark band */
+  --yellow: #e8c020;                  /* belly: accents and the "Join us" button */
+  --on-ink: oklch(0.84 0.015 275);    /* secondary text on the footer */
 
   --t-display: clamp(2.5rem, 6vw, 5rem);
   --t-title: clamp(1.9rem, 3.4vw, 3rem);
@@ -46,7 +49,7 @@ p + p { margin-top: 1em; }
 a { color: inherit; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 a:hover { text-decoration-thickness: 3px; }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
-.band-dark :focus-visible, .site-footer :focus-visible { outline-color: var(--yellow); }
+.callout :focus-visible, .site-footer :focus-visible { outline-color: var(--yellow); }
 [hidden] { display: none !important; }
 
 .container { width: min(var(--max), 100% - 2 * var(--s3)); margin-inline: auto; }
@@ -79,28 +82,28 @@ a:hover { text-decoration-thickness: 3px; }
 @media (max-width: 389px) { .site-header .container { width: calc(100% - 32px); } }
 @media (max-width: 460px) { .brand img { width: 48px; height: 48px; } .brand { gap: 8px; } .brand-text strong { font-size: .9375rem; letter-spacing: -.02em; } .brand-text span { font-size: .78rem; } .site-header .container { gap: 12px; } }
 
-/* ---------- Dark title band + full-width photo (top of every page) ---------- */
-.band-dark { background: var(--ink); color: var(--paper); }
-.band-dark .container { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--s3); align-items: end; padding-block: var(--s4); }
-.band-dark .place { grid-column: 1 / -1; font-size: var(--t-small); color: var(--on-ink); }
-.band-dark h1 { grid-column: span 8; }
-.band-dark .intro { grid-column: span 4; color: var(--on-ink); }
+/* ---------- Eggshell title band + full-width photo (top of every page) ---------- */
+.band { background: var(--egg); color: var(--ink); border-top: 6px solid var(--yellow); }
+.band .container { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--s3); align-items: end; padding-block: var(--s4); }
+.band .place { grid-column: 1 / -1; font-size: var(--t-small); color: var(--bark); }
+.band h1 { grid-column: span 8; }
+.band .intro { grid-column: span 4; color: var(--bark); }
 .photo { position: relative; }
 .photo img { width: 100%; height: clamp(260px, 52vh, 620px); object-fit: cover; object-position: var(--focus, 50% 50%); }
 .home .photo img { height: clamp(300px, 58vh, 700px); }
 .photo figcaption { padding-top: var(--s1); font-size: var(--t-small); color: var(--grey); }
 @media (max-width: 860px) {
-  .band-dark .container { padding-block: var(--s4) var(--s3); }
-  .band-dark h1, .band-dark .intro { grid-column: 1 / -1; }
+  .band .container { padding-block: var(--s4) var(--s3); }
+  .band h1, .band .intro { grid-column: 1 / -1; }
 }
 
 /* ---------- Buttons ---------- */
 .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 10px 20px; font-weight: 600; line-height: 1.2; text-decoration: none; border: 2px solid currentColor; }
 .btn-primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .btn-primary:hover { background: var(--paper); color: var(--ink); }
-.band-dark .btn-primary { background: var(--yellow); color: var(--ink); border-color: var(--yellow); }
-.band-dark .btn-primary:hover { background: var(--paper); border-color: var(--paper); }
-.band-dark .btn-ghost:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+.band .btn-ghost:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.callout .btn-primary { background: var(--yellow); color: var(--ink); border-color: var(--yellow); }
+.callout .btn-primary:hover { background: var(--paper); border-color: var(--paper); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: var(--s3); }
 
 /* ---------- Sections ---------- */
@@ -149,8 +152,8 @@ details.more summary { cursor: pointer; font-weight: 600; padding-block: 12px; t
 details.more summary:hover { text-decoration-thickness: 3px; }
 @media (max-width: 600px) { .timeline li { grid-template-columns: 1fr; gap: 2px; } }
 
-/* Yellow call to action */
-.callout { background: var(--yellow); }
+/* Dark blue call to action */
+.callout { background: var(--blue); color: var(--paper); border-bottom: 6px solid var(--yellow); }
 .callout .container { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--s3); align-items: end; padding-block: var(--s4); }
 .callout h2 { grid-column: span 4; align-self: start; }
 .callout p { grid-column: span 5; font-size: var(--t-lead); line-height: 1.45; }
@@ -290,4 +293,4 @@ details.more summary:hover { text-decoration-thickness: 3px; }
 .site-footer .bottom { margin-top: var(--s4); font-size: var(--t-small); }
 @media (max-width: 860px) { .site-footer .cols > div:first-child { grid-column: 1 / -1; } .site-footer .cols > div { grid-column: span 6; } }
 
-@media print { .site-header { position: static; } .nav, .nav-toggle, .callout, .photo, .pub-toolbar { display: none; } .band-dark, .site-footer { background: none; color: #000; } }
+@media print { .site-header { position: static; } .nav, .nav-toggle, .callout, .photo, .pub-toolbar { display: none; } .band, .site-footer { background: none; color: #000; } }
