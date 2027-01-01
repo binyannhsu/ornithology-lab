@@ -241,6 +241,13 @@ details.more summary:hover { text-decoration-thickness: 3px; }
 .feat figure { grid-column: 3 / -1; margin-top: var(--s1); }
 .feat figure img { width: 100%; max-height: 420px; object-fit: cover; }
 .feat figcaption { padding-top: var(--s1); font-size: var(--t-small); color: var(--grey); }
+.feat .poster { display: flex; align-items: flex-start; gap: var(--s2); }
+.feat .poster > a { flex: none; }
+.feat .poster img { flex: none; width: 168px; height: auto; max-height: none; border: 1px solid var(--line); }
+.feat .poster figcaption { padding-top: 0; }
+.feat .poster figcaption span { display: block; }
+.feat .poster-open { display: inline-block; margin-top: 12px; color: var(--ink); font-weight: 600; }
+@media (max-width: 460px) { .feat .poster img { width: 120px; } }
 .callout-text { grid-column: span 5; }
 .callout .callout-text p + p { margin-top: var(--s1); }
 @media (max-width: 860px) { .callout-text { grid-column: 1 / -1; } }
