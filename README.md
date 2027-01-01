@@ -14,6 +14,7 @@ The site is plain HTML and CSS with no build step, so it can be hosted on GitHub
 | `publications.html` | Journal papers (with search box) and conference presentations |
 | `people.html` | PI, current members, alumni |
 | `achievements.html` | Student achievements, in English and Traditional Chinese |
+| `join.html` | Join us: for prospective students and postdocs |
 | `profile.html` | PI CV: positions, education, grants, peer review |
 
 Shared styles are in `assets/css/style.css`, the menu and publication search in `assets/js/main.js`.
@@ -38,8 +39,8 @@ It is an unmodified copy of `skills/web-design-engineer` (version 1.3.1, commit 
 - **Add a photo to a research theme:** resize it to 1408 px wide, save it in `assets/img/photos/`, and copy a `<figure class="wide">` into the theme in `research.html`, just above the collaborators. Credit the photographer in the caption.
 - **Photo credits:** `tit-eggs-2019.jpg` is © Pierre-Lou Chapot, who allows Bin-Yan to use it for non-commercial purposes only. Keep the credit next to it, and ask the photographer before any other use.
 - **Swap a banner:** replace the file in `assets/img/photos/` with one of the same name, or change the `<img src=...>` inside `<figure class="photo">`. `--focus` sets which part of the photo stays visible when it is cropped (left-right, then top-bottom).
-- **After changing `style.css`:** change the number in `style.css?v=...` in the head of all six pages (use today's date, or add a letter for a second change that day). Otherwise returning visitors can see the new page with the old styles for a while.
-- **Header and footer** are repeated in each page; change all six files when you edit them.
+- **After changing `style.css`:** change the number in `style.css?v=...` in the head of all seven pages (use today's date, or add a letter for a second change that day). Otherwise returning visitors can see the new page with the old styles for a while.
+- **Header and footer** are repeated in each page; change all seven files when you edit them.
 
 ## Publishing with GitHub Pages
 

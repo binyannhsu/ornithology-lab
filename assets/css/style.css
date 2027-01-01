@@ -71,7 +71,7 @@ a:hover { text-decoration-thickness: 3px; }
 .nav a[aria-current="page"] { border-bottom-color: var(--yellow); }
 .nav-toggle { display: none; width: 48px; height: 48px; place-items: center; background: none; border: 2px solid var(--ink); color: var(--ink); cursor: pointer; }
 .nav-toggle svg { width: 24px; height: 24px; display: block; }
-@media (max-width: 1039px) {
+@media (max-width: 1119px) {
   .nav-toggle { display: grid; }
   .nav { position: absolute; top: 100%; left: 0; right: 0; background: var(--paper); border-bottom: var(--rule); display: none; }
   .nav.open { display: block; }
